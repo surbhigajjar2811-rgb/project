@@ -1,0 +1,22 @@
+.img-fluid{
+    height: 100px;
+    width: 100px;
+border-color: darkgreen;
+border-width: 5px;
+border-radius: 50%;
+padding: 8px;
+margin: 10px;
+text-align: start;
+
+}
+p{
+ font-size:35px;
+ font-style: oblique;
+ font-weight: 100;
+ text-align: center;
+}
+form{
+  
+    justify-content: end;
+    margin: 34px;
+}

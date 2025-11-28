@@ -1,0 +1,13 @@
+.form-label{
+    color:darkgreen;
+    font-style: oblique;
+    font-size: 20px;
+  
+   
+}
+.form-control
+{
+border-color: darkgreen;
+border-width: 3px;
+width: 500px;
+}
